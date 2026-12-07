@@ -273,4 +273,5 @@ https://github.com/KamilMakiela/Python-SFA
 
 Jondrow, J., Lovell, C. A. K., Materov, I. S., and Schmidt, P. (1982). "*On the estimation of technical inefficiency in the stochastic frontier production function model*". Journal of Econometrics, 19(2–3), 233–238. https://doi.org/10.1016/0304-4076(82)90004-5
 
-Makieła, K. (2026). "*Model uncertainty under non-Gaussian errors: Bayesian model averaging and selection in stochastic frontier models*". Available on arXiv.
+Makieła, K. (2026). "Model Uncertainty under non-Gaussian Errors: Bayesian Model Averaging and Selection in Stochastic Frontier Models". *Central European Journal of Economic Modelling and Econometrics, 18*(2), 219–252. [https://doi.org/10.24425/cejeme.2026.17367](https://doi.org/10.24425/cejeme.2026.17367)
+
